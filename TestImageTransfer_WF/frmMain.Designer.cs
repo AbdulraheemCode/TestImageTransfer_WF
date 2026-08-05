@@ -29,9 +29,10 @@
         private void InitializeComponent()
         {
             this.label1 = new System.Windows.Forms.Label();
-            this.pbMain = new System.Windows.Forms.PictureBox();
             this.btnPic1 = new System.Windows.Forms.Button();
             this.btnPic2 = new System.Windows.Forms.Button();
+            this.btnPic3 = new System.Windows.Forms.Button();
+            this.pbMain = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pbMain)).BeginInit();
             this.SuspendLayout();
             // 
@@ -45,16 +46,6 @@
             this.label1.Size = new System.Drawing.Size(192, 58);
             this.label1.TabIndex = 0;
             this.label1.Text = "Main Form";
-            // 
-            // pbMain
-            // 
-            this.pbMain.Image = global::TestImageTransfer_WF.Properties.Resources.Boy;
-            this.pbMain.Location = new System.Drawing.Point(52, 109);
-            this.pbMain.Name = "pbMain";
-            this.pbMain.Size = new System.Drawing.Size(334, 284);
-            this.pbMain.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbMain.TabIndex = 1;
-            this.pbMain.TabStop = false;
             // 
             // btnPic1
             // 
@@ -78,11 +69,33 @@
             this.btnPic2.UseVisualStyleBackColor = true;
             this.btnPic2.Click += new System.EventHandler(this.btnPic2_Click);
             // 
+            // btnPic3
+            // 
+            this.btnPic3.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 15F, System.Drawing.FontStyle.Bold);
+            this.btnPic3.Location = new System.Drawing.Point(142, 485);
+            this.btnPic3.Name = "btnPic3";
+            this.btnPic3.Size = new System.Drawing.Size(154, 47);
+            this.btnPic3.TabIndex = 4;
+            this.btnPic3.Text = "Picture 3";
+            this.btnPic3.UseVisualStyleBackColor = true;
+            this.btnPic3.Click += new System.EventHandler(this.btnPic3_Click);
+            // 
+            // pbMain
+            // 
+            this.pbMain.Image = global::TestImageTransfer_WF.Properties.Resources.Strong;
+            this.pbMain.Location = new System.Drawing.Point(52, 109);
+            this.pbMain.Name = "pbMain";
+            this.pbMain.Size = new System.Drawing.Size(334, 284);
+            this.pbMain.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbMain.TabIndex = 1;
+            this.pbMain.TabStop = false;
+            // 
             // frmMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(448, 513);
+            this.ClientSize = new System.Drawing.Size(448, 550);
+            this.Controls.Add(this.btnPic3);
             this.Controls.Add(this.btnPic2);
             this.Controls.Add(this.btnPic1);
             this.Controls.Add(this.pbMain);
@@ -103,6 +116,7 @@
         private System.Windows.Forms.PictureBox pbMain;
         private System.Windows.Forms.Button btnPic1;
         private System.Windows.Forms.Button btnPic2;
+        private System.Windows.Forms.Button btnPic3;
     }
 }
 

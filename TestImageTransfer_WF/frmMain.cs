@@ -26,5 +26,10 @@ namespace TestImageTransfer_WF
         {
             pbMain.Image = Properties.Resources.Girl;
         }
+
+        private void btnPic3_Click(object sender, EventArgs e)
+        {
+            pbMain.Image = Properties.Resources.Strong;
+        }
     }
 }
