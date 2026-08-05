@@ -17,19 +17,35 @@ namespace TestImageTransfer_WF
             InitializeComponent();
         }
 
-        private void btnPic1_Click(object sender, EventArgs e)
+        private void btnPic_Click(object sender, EventArgs e)
         {
-            pbMain.Image = Properties.Resources.Boy;
+            Button btnPictuer = (Button)sender;
+
+            switch (btnPictuer.Name)
+            {
+                
+                case "btnPic1":
+                    pbMain.Image = Properties.Resources.Boy;
+                break;
+
+                case "btnPic2":
+                    pbMain.Image = Properties.Resources.Girl;
+                break;
+
+                case "btnPic3":
+                    pbMain.Image = Properties.Resources.Strong;
+                break;
+
+                default:
+                    pbMain.Image = Properties.Resources.Boy;
+                    break;
+
+            }
         }
 
-        private void btnPic2_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
-            pbMain.Image = Properties.Resources.Girl;
-        }
-
-        private void btnPic3_Click(object sender, EventArgs e)
-        {
-            pbMain.Image = Properties.Resources.Strong;
+            this.Close();
         }
     }
 }
