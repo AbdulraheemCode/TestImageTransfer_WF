@@ -91,5 +91,8 @@
   <ItemGroup>
     <None Include="Resources\Girl.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Local Driving License 512.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

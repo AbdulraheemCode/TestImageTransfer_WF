@@ -36,6 +36,10 @@ namespace TestImageTransfer_WF
                     pbMain.Image = Properties.Resources.Strong;
                 break;
 
+                case "btnPic4":
+                    pbMain.Image = Properties.Resources.Local_Driving_License_512;
+                break;
+
                 default:
                     pbMain.Image = Properties.Resources.Boy;
                     break;
@@ -46,6 +50,11 @@ namespace TestImageTransfer_WF
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void frmMain_Load(object sender, EventArgs e)
+        {
+            pbMain.Image = Properties.Resources.Boy;
         }
     }
 }
