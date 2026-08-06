@@ -31,12 +31,24 @@ namespace TestImageTransfer_WF.Forms
             tbLastName.Clear();
             lblFullName.Text = "";
             btnPrint.Enabled = false;
+            btnClear.Enabled = false;
+            tbFirstName.Focus();
 
         }
 
         private void AllTextBoxes_TextChanged(object sender, EventArgs e)
         {
             btnPrint.Enabled = _CheckFillAllTextBoxesInfo();
+            btnClear.Enabled = _IsAnyTextBoxEmpty();
+        }
+
+        private bool _IsAnyTextBoxEmpty()
+        {
+            return !string.IsNullOrWhiteSpace(tbFirstName.Text)
+                || !string.IsNullOrWhiteSpace(tbSecondName.Text)
+                || !string.IsNullOrWhiteSpace(tbThirdName.Text)
+                || !string.IsNullOrWhiteSpace(tbLastName.Text);
+
         }
 
         private bool _CheckFillAllTextBoxesInfo()
@@ -62,6 +74,11 @@ namespace TestImageTransfer_WF.Forms
 
             lblFullName.Text = FullName;
 
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            _ResetDefaultValues();
         }
     }
 }
