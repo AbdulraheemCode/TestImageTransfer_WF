@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using TestImageTransfer_WF.Forms;
 
 namespace TestImageTransfer_WF
 {
@@ -55,6 +56,12 @@ namespace TestImageTransfer_WF
         private void frmMain_Load(object sender, EventArgs e)
         {
             pbMain.Image = Properties.Resources.Boy;
+        }
+
+        private void btnSubForm_Click(object sender, EventArgs e)
+        {
+            frmSubForm frm = new frmSubForm();
+            frm.ShowDialog();
         }
     }
 }
