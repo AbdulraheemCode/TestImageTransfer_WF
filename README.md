@@ -1,6 +1,8 @@
 # Image Testing App
 
 This is a Simple Project To Testing Of Image in Windows Form
+This project is part of my Git and GitHub practice.
+
 
 ## Features
 
