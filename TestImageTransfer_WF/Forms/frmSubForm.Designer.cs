@@ -41,6 +41,7 @@
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.lblFullName = new System.Windows.Forms.Label();
+            this.btnClear = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -71,7 +72,7 @@
             this.tbFirstName.Location = new System.Drawing.Point(44, 179);
             this.tbFirstName.Name = "tbFirstName";
             this.tbFirstName.Size = new System.Drawing.Size(225, 41);
-            this.tbFirstName.TabIndex = 3;
+            this.tbFirstName.TabIndex = 1;
             this.tbFirstName.TextChanged += new System.EventHandler(this.AllTextBoxes_TextChanged);
             // 
             // tbSecondName
@@ -80,7 +81,7 @@
             this.tbSecondName.Location = new System.Drawing.Point(280, 179);
             this.tbSecondName.Name = "tbSecondName";
             this.tbSecondName.Size = new System.Drawing.Size(225, 41);
-            this.tbSecondName.TabIndex = 5;
+            this.tbSecondName.TabIndex = 2;
             this.tbSecondName.TextChanged += new System.EventHandler(this.AllTextBoxes_TextChanged);
             // 
             // label3
@@ -100,7 +101,7 @@
             this.tbLastName.Location = new System.Drawing.Point(752, 179);
             this.tbLastName.Name = "tbLastName";
             this.tbLastName.Size = new System.Drawing.Size(225, 41);
-            this.tbLastName.TabIndex = 7;
+            this.tbLastName.TabIndex = 4;
             this.tbLastName.TextChanged += new System.EventHandler(this.AllTextBoxes_TextChanged);
             // 
             // label4
@@ -120,7 +121,7 @@
             this.tbThirdName.Location = new System.Drawing.Point(516, 179);
             this.tbThirdName.Name = "tbThirdName";
             this.tbThirdName.Size = new System.Drawing.Size(225, 41);
-            this.tbThirdName.TabIndex = 9;
+            this.tbThirdName.TabIndex = 3;
             this.tbThirdName.TextChanged += new System.EventHandler(this.AllTextBoxes_TextChanged);
             // 
             // label5
@@ -140,8 +141,8 @@
             this.btnPrint.ForeColor = System.Drawing.Color.DarkCyan;
             this.btnPrint.Location = new System.Drawing.Point(261, 383);
             this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(495, 59);
-            this.btnPrint.TabIndex = 10;
+            this.btnPrint.Size = new System.Drawing.Size(244, 59);
+            this.btnPrint.TabIndex = 5;
             this.btnPrint.Text = "Print";
             this.btnPrint.UseVisualStyleBackColor = true;
             this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
@@ -176,12 +177,25 @@
             this.lblFullName.Text = "Full Name is Here ";
             this.lblFullName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // btnClear
+            // 
+            this.btnClear.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 25F, System.Drawing.FontStyle.Bold);
+            this.btnClear.ForeColor = System.Drawing.Color.DarkCyan;
+            this.btnClear.Location = new System.Drawing.Point(523, 383);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Size = new System.Drawing.Size(244, 59);
+            this.btnClear.TabIndex = 6;
+            this.btnClear.Text = "Clear";
+            this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // 
             // frmSubForm
             // 
             this.AcceptButton = this.btnPrint;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1017, 479);
+            this.Controls.Add(this.btnClear);
             this.Controls.Add(this.lblFullName);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.btnPrint);
@@ -219,5 +233,6 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label lblFullName;
+        private System.Windows.Forms.Button btnClear;
     }
 }
