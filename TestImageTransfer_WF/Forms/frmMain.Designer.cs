@@ -34,6 +34,7 @@
             this.btnPic3 = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
             this.btnPic4 = new System.Windows.Forms.Button();
+            this.btnSubForm = new System.Windows.Forms.Button();
             this.pbMain = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pbMain)).BeginInit();
             this.SuspendLayout();
@@ -86,7 +87,7 @@
             // 
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnClose.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 15F, System.Drawing.FontStyle.Bold);
-            this.btnClose.Location = new System.Drawing.Point(59, 475);
+            this.btnClose.Location = new System.Drawing.Point(60, 526);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(321, 47);
             this.btnClose.TabIndex = 5;
@@ -105,6 +106,18 @@
             this.btnPic4.UseVisualStyleBackColor = true;
             this.btnPic4.Click += new System.EventHandler(this.btnPic_Click);
             // 
+            // btnSubForm
+            // 
+            this.btnSubForm.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnSubForm.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 15F, System.Drawing.FontStyle.Bold);
+            this.btnSubForm.Location = new System.Drawing.Point(60, 472);
+            this.btnSubForm.Name = "btnSubForm";
+            this.btnSubForm.Size = new System.Drawing.Size(321, 47);
+            this.btnSubForm.TabIndex = 7;
+            this.btnSubForm.Text = "Go To Sub Form";
+            this.btnSubForm.UseVisualStyleBackColor = true;
+            this.btnSubForm.Click += new System.EventHandler(this.btnSubForm_Click);
+            // 
             // pbMain
             // 
             this.pbMain.Image = global::TestImageTransfer_WF.Properties.Resources.Local_Driving_License_512;
@@ -121,7 +134,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnClose;
-            this.ClientSize = new System.Drawing.Size(448, 550);
+            this.ClientSize = new System.Drawing.Size(448, 615);
+            this.Controls.Add(this.btnSubForm);
             this.Controls.Add(this.btnPic4);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.btnPic3);
@@ -149,6 +163,7 @@
         private System.Windows.Forms.Button btnPic3;
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Button btnPic4;
+        private System.Windows.Forms.Button btnSubForm;
     }
 }
 
