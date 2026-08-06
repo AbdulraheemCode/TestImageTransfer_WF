@@ -53,12 +53,14 @@ namespace TestImageTransfer_WF.Forms
 
         private void btnPrint_Click(object sender, EventArgs e)
         {
-            
-            lblFullName.Text =
+
+            string FullName =
                 tbFirstName.Text + " " +
                 tbSecondName.Text + " " +
                 tbThirdName.Text + " " +
                 tbLastName.Text;
+
+            lblFullName.Text = FullName;
 
         }
     }
