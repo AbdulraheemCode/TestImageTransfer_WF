@@ -38,10 +38,10 @@
             this.tbThirdName = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
             this.btnPrint = new System.Windows.Forms.Button();
-            this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.lblFullName = new System.Windows.Forms.Label();
             this.btnClear = new System.Windows.Forms.Button();
+            this.btnReturn = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -137,23 +137,15 @@
             // 
             // btnPrint
             // 
-            this.btnPrint.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 25F, System.Drawing.FontStyle.Bold);
+            this.btnPrint.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 18F, System.Drawing.FontStyle.Bold);
             this.btnPrint.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnPrint.Location = new System.Drawing.Point(261, 383);
+            this.btnPrint.Location = new System.Drawing.Point(216, 396);
             this.btnPrint.Name = "btnPrint";
-            this.btnPrint.Size = new System.Drawing.Size(244, 59);
+            this.btnPrint.Size = new System.Drawing.Size(191, 48);
             this.btnPrint.TabIndex = 5;
             this.btnPrint.Text = "Print";
             this.btnPrint.UseVisualStyleBackColor = true;
             this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
-            // 
-            // label6
-            // 
-            this.label6.Location = new System.Drawing.Point(196, 279);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(651, 50);
-            this.label6.TabIndex = 11;
-            this.label6.Text = "label6";
             // 
             // label7
             // 
@@ -170,7 +162,7 @@
             // 
             this.lblFullName.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 25F, System.Drawing.FontStyle.Bold);
             this.lblFullName.ForeColor = System.Drawing.Color.OrangeRed;
-            this.lblFullName.Location = new System.Drawing.Point(143, 279);
+            this.lblFullName.Location = new System.Drawing.Point(143, 274);
             this.lblFullName.Name = "lblFullName";
             this.lblFullName.Size = new System.Drawing.Size(730, 50);
             this.lblFullName.TabIndex = 11;
@@ -179,15 +171,27 @@
             // 
             // btnClear
             // 
-            this.btnClear.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 25F, System.Drawing.FontStyle.Bold);
+            this.btnClear.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 18F, System.Drawing.FontStyle.Bold);
             this.btnClear.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnClear.Location = new System.Drawing.Point(523, 383);
+            this.btnClear.Location = new System.Drawing.Point(413, 396);
             this.btnClear.Name = "btnClear";
-            this.btnClear.Size = new System.Drawing.Size(244, 59);
+            this.btnClear.Size = new System.Drawing.Size(191, 48);
             this.btnClear.TabIndex = 6;
             this.btnClear.Text = "Clear";
             this.btnClear.UseVisualStyleBackColor = true;
             this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // 
+            // btnReturn
+            // 
+            this.btnReturn.Font = new System.Drawing.Font("IBM Plex Sans Arabic", 18F, System.Drawing.FontStyle.Bold);
+            this.btnReturn.ForeColor = System.Drawing.Color.DarkCyan;
+            this.btnReturn.Location = new System.Drawing.Point(610, 396);
+            this.btnReturn.Name = "btnReturn";
+            this.btnReturn.Size = new System.Drawing.Size(191, 48);
+            this.btnReturn.TabIndex = 12;
+            this.btnReturn.Text = "Return Main";
+            this.btnReturn.UseVisualStyleBackColor = true;
+            this.btnReturn.Click += new System.EventHandler(this.btnReturn_Click);
             // 
             // frmSubForm
             // 
@@ -195,9 +199,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1017, 479);
+            this.Controls.Add(this.btnReturn);
             this.Controls.Add(this.btnClear);
             this.Controls.Add(this.lblFullName);
-            this.Controls.Add(this.label6);
             this.Controls.Add(this.btnPrint);
             this.Controls.Add(this.tbThirdName);
             this.Controls.Add(this.label5);
@@ -230,9 +234,9 @@
         private System.Windows.Forms.TextBox tbThirdName;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Button btnPrint;
-        private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label lblFullName;
         private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.Button btnReturn;
     }
 }

@@ -60,8 +60,12 @@ namespace TestImageTransfer_WF
 
         private void btnSubForm_Click(object sender, EventArgs e)
         {
-            frmSubForm frm = new frmSubForm();
+            
+            frmSubForm frm = new frmSubForm(this);
+            this.Hide();
             frm.ShowDialog();
+
         }
+
     }
 }

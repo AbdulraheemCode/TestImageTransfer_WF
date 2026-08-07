@@ -12,9 +12,12 @@ namespace TestImageTransfer_WF.Forms
 {
     public partial class frmSubForm : Form
     {
-        public frmSubForm()
+        private frmMain _frmMain;
+
+        public frmSubForm(frmMain frmM)
         {
             InitializeComponent();
+            _frmMain = frmM;
         }
 
         private void frmSubForm_Load(object sender, EventArgs e)
@@ -79,6 +82,14 @@ namespace TestImageTransfer_WF.Forms
         private void btnClear_Click(object sender, EventArgs e)
         {
             _ResetDefaultValues();
+        }
+
+        private void btnReturn_Click(object sender, EventArgs e)
+        {
+
+            _frmMain.Show();
+            this.Close();
+
         }
     }
 }
