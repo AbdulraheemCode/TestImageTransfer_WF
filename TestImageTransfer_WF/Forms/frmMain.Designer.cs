@@ -35,6 +35,7 @@
             this.btnClose = new System.Windows.Forms.Button();
             this.btnPic4 = new System.Windows.Forms.Button();
             this.btnSubForm = new System.Windows.Forms.Button();
+            this.btnExit = new System.Windows.Forms.Button();
             this.pbMain = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pbMain)).BeginInit();
             this.SuspendLayout();
@@ -118,6 +119,19 @@
             this.btnSubForm.UseVisualStyleBackColor = true;
             this.btnSubForm.Click += new System.EventHandler(this.btnSubForm_Click);
             // 
+            // btnExit
+            // 
+            this.btnExit.BackgroundImage = global::TestImageTransfer_WF.Properties.Resources.close;
+            this.btnExit.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.btnExit.FlatAppearance.BorderSize = 0;
+            this.btnExit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnExit.Location = new System.Drawing.Point(389, 12);
+            this.btnExit.Name = "btnExit";
+            this.btnExit.Size = new System.Drawing.Size(47, 46);
+            this.btnExit.TabIndex = 8;
+            this.btnExit.UseVisualStyleBackColor = true;
+            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            // 
             // pbMain
             // 
             this.pbMain.Image = global::TestImageTransfer_WF.Properties.Resources.Local_Driving_License_512;
@@ -135,6 +149,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnClose;
             this.ClientSize = new System.Drawing.Size(448, 615);
+            this.Controls.Add(this.btnExit);
             this.Controls.Add(this.btnSubForm);
             this.Controls.Add(this.btnPic4);
             this.Controls.Add(this.btnClose);
@@ -143,7 +158,7 @@
             this.Controls.Add(this.btnPic1);
             this.Controls.Add(this.pbMain);
             this.Controls.Add(this.label1);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Main";
@@ -164,6 +179,7 @@
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Button btnPic4;
         private System.Windows.Forms.Button btnSubForm;
+        private System.Windows.Forms.Button btnExit;
     }
 }
 
