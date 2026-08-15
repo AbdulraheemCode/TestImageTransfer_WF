@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="TestConsoleApp/TestConsoleApp.csproj" />
   <Project Path="TestImageTransfer_WF/TestImageTransfer_WF.csproj" Id="3f5ffd95-25a7-4ae3-8cda-345f4cada5e6" />
 </Solution>
